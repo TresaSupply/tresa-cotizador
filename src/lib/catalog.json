@@ -1,0 +1,813 @@
+[
+  {
+    "sku": "B4",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 90X120",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B5",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 70X90",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B6",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 50X70",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B7",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 24X80",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B8",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 30X50",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B9",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 20X30",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B10",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 40X40",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B11",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA AZUL · industrial · cal. 150 · 20X30",
+    "unit": "kg",
+    "cents": 6875,
+    "roll": null
+  },
+  {
+    "sku": "B12",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 55 X 125",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B13",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 50 X 200",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B14",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 74 X 100",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B15",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · industrial · cal. 150 · 50 X 150",
+    "unit": "kg",
+    "cents": 6250,
+    "roll": null
+  },
+  {
+    "sku": "B16",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · virgen · cal. 150 · 20 x 30",
+    "unit": "kg",
+    "cents": 6500,
+    "roll": null
+  },
+  {
+    "sku": "B17",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · virgen · cal. 150 · 30 x 50",
+    "unit": "kg",
+    "cents": 6500,
+    "roll": null
+  },
+  {
+    "sku": "B18",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · virgen · cal. 300 · 25 x 40",
+    "unit": "kg",
+    "cents": 6500,
+    "roll": null
+  },
+  {
+    "sku": "B19",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · virgen · cal. 300 · 40 x 90",
+    "unit": "kg",
+    "cents": 6500,
+    "roll": null
+  },
+  {
+    "sku": "B20",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · virgen · cal. 300 · 40 x 50",
+    "unit": "kg",
+    "cents": 6500,
+    "roll": null
+  },
+  {
+    "sku": "B21",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · virgen · cal. 300 · 50 x 20",
+    "unit": "kg",
+    "cents": 6500,
+    "roll": null
+  },
+  {
+    "sku": "B22",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · virgen · cal. 300 · 50 x 70",
+    "unit": "kg",
+    "cents": 6500,
+    "roll": null
+  },
+  {
+    "sku": "B23",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · virgen · cal. 300 · 90 x 60",
+    "unit": "kg",
+    "cents": 6500,
+    "roll": null
+  },
+  {
+    "sku": "B24",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO DE BAJA TRANSPARENTE · virgen · cal. 300 · 90 x 120",
+    "unit": "kg",
+    "cents": 6500,
+    "roll": null
+  },
+  {
+    "sku": "B25",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO NEGRA · basura · cal. 300 · 50 x 70",
+    "unit": "kg",
+    "cents": 3800,
+    "roll": null
+  },
+  {
+    "sku": "B26",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO NEGRA · basura · cal. 300 · 70 x 90",
+    "unit": "kg",
+    "cents": 3800,
+    "roll": null
+  },
+  {
+    "sku": "B27",
+    "family": "Bolsas plásticas",
+    "name": "BOLSA DE POLIETILENO NEGRA · basura · cal. 300 · 90 x 120",
+    "unit": "kg",
+    "cents": 3800,
+    "roll": null
+  },
+  {
+    "sku": "F5",
+    "family": "Foam",
+    "name": "POLYFOAM LIGERO BLANCO 1/2″ · 1.30 x 30 M",
+    "unit": "rollo",
+    "cents": 107180,
+    "roll": [
+      1300,
+      30000
+    ]
+  },
+  {
+    "sku": "F6",
+    "family": "Foam",
+    "name": "POLYFOAM LIGERO BLANCO 1/2″ · 1.30 X 59 M",
+    "unit": "rollo",
+    "cents": null,
+    "roll": [
+      1300,
+      59000
+    ]
+  },
+  {
+    "sku": "F7",
+    "family": "Foam",
+    "name": "POLYFOAM LIGERO BLANCO 1/4″ · 2.00 x 55 M",
+    "unit": "rollo",
+    "cents": 98207,
+    "roll": [
+      2000,
+      55000
+    ]
+  },
+  {
+    "sku": "F8",
+    "family": "Foam",
+    "name": "POLYFOAM LIGERO BLANCO 3/16″ · 2.00 X 70 M",
+    "unit": "rollo",
+    "cents": 98679,
+    "roll": [
+      2000,
+      70000
+    ]
+  },
+  {
+    "sku": "F9",
+    "family": "Foam",
+    "name": "POLYFOAM LIGERO BLANCO 1/8″ · 2.00 X 105 M",
+    "unit": "rollo",
+    "cents": 89971,
+    "roll": [
+      2000,
+      105000
+    ]
+  },
+  {
+    "sku": "F10",
+    "family": "Foam",
+    "name": "POLYFOAM LIGERO BLANCO 3/32″ · 2.00 X 140 M",
+    "unit": "rollo",
+    "cents": 89971,
+    "roll": [
+      2000,
+      140000
+    ]
+  },
+  {
+    "sku": "F11",
+    "family": "Foam",
+    "name": "POLYFOAM LIGERO BLANCO 1/16″ · 2.00 X 210 M",
+    "unit": "rollo",
+    "cents": 97811,
+    "roll": [
+      2000,
+      210000
+    ]
+  },
+  {
+    "sku": "F12",
+    "family": "Foam",
+    "name": "POLYFOAM LIGERO BLANCO 1/25″ · 2.00 X 210 M",
+    "unit": "rollo",
+    "cents": 94428,
+    "roll": [
+      2000,
+      210000
+    ]
+  },
+  {
+    "sku": "F13",
+    "family": "Foam",
+    "name": "POLYFOAM LIGERO BLANCO 1/32″ · 2.00 X 315 M",
+    "unit": "rollo",
+    "cents": 111653,
+    "roll": [
+      2000,
+      315000
+    ]
+  },
+  {
+    "sku": "F14",
+    "family": "Empaque",
+    "name": "POLIBURBUJA NORMAL 3/16″ · 1.20 X 120 M",
+    "unit": "rollo",
+    "cents": 55000,
+    "roll": null
+  },
+  {
+    "sku": "F15",
+    "family": "Empaque",
+    "name": "POLIBURBUJA NORMAL 1/2″ · 1.20 X 60 M",
+    "unit": "rollo",
+    "cents": 52467,
+    "roll": null
+  },
+  {
+    "sku": "E4",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 50, 600 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E5",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 50, 700 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E6",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 50, 800 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E7",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 50, 900 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E8",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 50, 1000 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E9",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 50, 1100 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E10",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 50, 1200 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E11",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 50, 1300 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E12",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 50, 1400 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E13",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 60, 800 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E14",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 60, 900 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E15",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 60, 1000 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E16",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 60, 1100 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E17",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 60, 1200 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E18",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 60, 1300 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E19",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 60, 1500 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E20",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 70, 1000 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E21",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 70, 1200 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E22",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 70, 1400 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E23",
+    "family": "Emplaye",
+    "name": "Película plástica manual 18” cal. 80, 1500 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E24",
+    "family": "Emplaye",
+    "name": "Película plástica manual 12” cal. 70, 1500 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E25",
+    "family": "Emplaye",
+    "name": "Película plástica manual preest. 17” 26 1000",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E26",
+    "family": "Emplaye",
+    "name": "Película plástica manual preest. 17” 26 1200",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E27",
+    "family": "Emplaye",
+    "name": "Película plástica manual preest. 17” 26 1500",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E28",
+    "family": "Emplaye",
+    "name": "Película manual color intenso 18” cal. 60, 800 ft (verde, azul, amarillo, rojo, naranja y negro)",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E29",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 50, 3500 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E30",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 60, 3500 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E31",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 60, 3800 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E32",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 60, 4300 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E33",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 60, 4800 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E34",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 60, 5800 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E35",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 70, 3800 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E36",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 70, 4300 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E37",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 70, 4800 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E38",
+    "family": "Emplaye",
+    "name": "Película plástica automática 20” cal. 80, 4800 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E39",
+    "family": "Emplaye",
+    "name": "Película plástica automática 30” cal. 70, 4800 ft",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E40",
+    "family": "Empaque",
+    "name": "Cinta transparente acrílica 1” x 100 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E41",
+    "family": "Empaque",
+    "name": "Cinta transparente acrílica 2” x 150 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E42",
+    "family": "Empaque",
+    "name": "Cinta transparente acrílica 2” x 100 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E43",
+    "family": "Empaque",
+    "name": "Cinta canela 2” x 150 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E44",
+    "family": "Empaque",
+    "name": "Cinta transparente HM 2” x 100",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E45",
+    "family": "Empaque",
+    "name": "Cinta transparente HM 2” x 150",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E46",
+    "family": "Empaque",
+    "name": "Cinta transparente / canela premium 2” x 150 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E47",
+    "family": "Empaque",
+    "name": "Cinta transparente / canela premium 3” x 100 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E48",
+    "family": "Empaque",
+    "name": "Cinta delimitadora 48 x 33 mts colores lisos",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E49",
+    "family": "Empaque",
+    "name": "Masking tape marca propia 18 x 50 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E50",
+    "family": "Empaque",
+    "name": "Masking tape marca propia 24 x 50 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E51",
+    "family": "Empaque",
+    "name": "Masking tape marca propia 48 x 50 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E52",
+    "family": "Emplaye",
+    "name": "Película plástica manual 5”",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E53",
+    "family": "Emplaye",
+    "name": "Película plástica manual 3”",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E54",
+    "family": "Emplaye",
+    "name": "Película plástica manual 5” 60 1000",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E55",
+    "family": "Emplaye",
+    "name": "Película plástica manual 3” 60 1000",
+    "unit": "rollo",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E56",
+    "family": "Empaque",
+    "name": "Cinta gorila reforzada 72 mm x 137 mts",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E57",
+    "family": "Empaque",
+    "name": "Rafia natural virgen cal. 3, 6 y 8",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E58",
+    "family": "Empaque",
+    "name": "Fleje manual suave de ½”",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E59",
+    "family": "Empaque",
+    "name": "Fleje poliéster moleteado / liso ½”",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E60",
+    "family": "Empaque",
+    "name": "Fleje poliéster moleteado / liso 5/8”",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E61",
+    "family": "Empaque",
+    "name": "Fleje de acero pavonado ½”, 5/8”, 3/4” y 1 ¼”",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E62",
+    "family": "Empaque",
+    "name": "Sello CPG para fleje manual ½”",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E63",
+    "family": "Empaque",
+    "name": "Sello SPO para fleje poliéster ½”",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "E64",
+    "family": "Empaque",
+    "name": "Sello SPO para fleje poliéster 5/8”",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "HZ",
+    "family": "Foam",
+    "name": "Hoja de polifoam a medida",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  },
+  {
+    "sku": "BZ",
+    "family": "Foam",
+    "name": "Bolsa de polifoam a medida",
+    "unit": "pieza",
+    "cents": null,
+    "roll": null
+  }
+]

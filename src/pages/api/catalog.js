@@ -1,0 +1,4 @@
+import { listCatalog } from '../../lib/api.mjs';
+import catalog from '../../lib/catalog.json';
+export const prerender = false;
+export const GET = () => listCatalog(catalog);

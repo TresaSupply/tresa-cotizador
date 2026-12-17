@@ -1,0 +1,16 @@
+Añadir en la página /empaque-industrial como Code Embed debajo del encabezado. Sustituir data-service con la URL HTTPS del cotizador desplegado. Probar familia preseleccionada, formulario, precio, vigencia, guardado y atribución antes de publicar. Webflow aloja la página y el servidor del cotizador registra las solicitudes.
+
+<iframe id="tresa-cotizador" data-service="URL_HTTPS_DEL_COTIZADOR" title="Tresa Supply | Empaque industrial y cotizador" style="display:block;width:100%;height:85vh;min-height:640px;border:0" loading="eager"></iframe>
+<script>
+(() => {
+  const iframe = document.getElementById('tresa-cotizador');
+  let service;
+  try { service = new URL(iframe.dataset.service); } catch { return; }
+  if (service.protocol !== 'https:') return;
+  const params = new URLSearchParams(window.location.search);
+  for (const key of ['producto', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']) {
+    if (params.has(key)) service.searchParams.set(key, params.get(key));
+  }
+  iframe.src = service.href;
+})();
+</script>

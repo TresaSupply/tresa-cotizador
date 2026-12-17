@@ -1,0 +1,5 @@
+{
+  "name":"tresa-cotizador",
+  "compatibility_date":"2026-12-17",
+  "d1_databases":[{"binding":"DB","database_name":"tresa-cotizaciones","database_id":"tresa-cotizaciones","migrations_dir":"drizzle"}]
+}
