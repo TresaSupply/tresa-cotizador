@@ -2,7 +2,15 @@
   "name": "tresa-cotizador",
   "private": true,
   "type": "module",
-  "scripts": {"dev":"astro dev","build":"astro build"},
-  "dependencies": {"astro":"^5.0.0"},
-  "engines":{"node":">=22"}
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "^12.6.13",
+    "astro": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
 }

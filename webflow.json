@@ -1,1 +1,5 @@
-{"framework":"astro"}
+{
+  "cloud": {
+    "framework": "astro"
+  }
+}
