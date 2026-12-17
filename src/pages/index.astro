@@ -17,6 +17,8 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.07;letter-spacing:-.035em}h1{font
 .film{display:grid;grid-template-columns:.7fr 1.3fr;gap:28px;align-items:center;margin-top:18px;padding:24px;background:#e9ece5}.film .format{background:#f6f8f3;margin:0;min-height:165px}.film .shape{width:126px;height:55px;transform:rotate(-15deg)}.film .roll:after{height:51px}.film ul{padding-left:20px;margin:12px 0 20px}.quote{background:var(--ink);color:white}.quote .shell{display:grid;grid-template-columns:.82fr 1.18fr;gap:42px}.quote .tag{color:var(--lime)}.quote p{color:#e0e7dd}.quote form{background:white;color:var(--ink);padding:24px}.quote form p{color:#405046}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:.91rem;font-weight:700}input,select,textarea{width:100%;padding:10px;margin:4px 0 10px;font:inherit;color:var(--ink);background:#fafcf8;border:1px solid #939f92;border-radius:2px}textarea{resize:vertical}.note{font-size:.83rem;margin:11px 0 0}.quote a{color:var(--lime)}footer{padding:23px 0;color:#405046;font-size:.86rem}:focus-visible{outline:3px solid #6bad43;outline-offset:3px}
 @media(max-width:890px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.shell{width:calc(100% - 30px)}header .shell{height:63px}nav a:first-child{display:none}.hero .shell,.film,.quote .shell{grid-template-columns:1fr;gap:21px}.hero .shell,.section{padding-block:33px}.hero figure{aspect-ratio:1.7}.film .format{min-height:96px}.fields{grid-template-columns:1fr;gap:0}.card{padding:13px}}
 .quote form [hidden]{display:none!important}
+.quote form .email-followup{display:flex;align-items:start;gap:.55rem;margin-top:14px}
+.quote form .email-followup input{width:auto;margin:.3em 0 0;accent-color:var(--green)}
 .quote-contact{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
 .quote form .quote-contact .btn{background:white;border:1px solid var(--green);color:var(--green)}
 .quote form .quote-contact .btn:hover{background:var(--paper)}.quote form h3{margin-top:10px}.quote form .result{border-left:3px solid var(--green);background:var(--paper);padding:16px;margin-top:15px}.quote form .error{color:#842622;font-weight:700}.quote .preview{background:#363d35;padding:10px 14px;margin-top:20px} .quote .preview[hidden]{display:none}</style>
@@ -49,6 +51,7 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.07;letter-spacing:-.035em}h1{font
 <p class="note">Ingresa un teléfono, un correo o ambos para que Tresa pueda dar seguimiento a tu solicitud.</p>
 <div class="fields"><label>Teléfono<input name="phone" type="tel" autocomplete="tel" maxlength="32"></label><label>Correo<input name="email" type="email" autocomplete="email" maxlength="254"></label></div>
 <label>Detalles del pedido (opcional)<textarea name="notes" rows="2" maxlength="1000" placeholder="Especificación, presentación o fecha requerida."></textarea></label>
+<label class="email-followup" id="email-followup" hidden><input type="checkbox" name="emailFollowup">Acepto recibir correos de seguimiento de Tresa sobre soluciones de empaque.</label>
 <button class="btn" type="submit" id="submit">Ver estimado y registrar solicitud</button>
 <p class="note">Tresa utiliza estos datos para registrar tu requerimiento y responder a tu solicitud. <a href="https://www.tresasupply.com/aviso-de-privacidad" target="_blank" rel="noopener" style="color:#386040">Aviso de privacidad</a>.</p>
 <p class="error" id="error" role="alert" hidden></p><div class="result" id="result" role="status" hidden></div>
@@ -60,6 +63,12 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.07;letter-spacing:-.035em}h1{font
 <script is:inline>
 const get = id => document.getElementById(id);
 const form = get('quote-form');
+const emailInput = form.elements.email;
+const followup = get('email-followup');
+emailInput.addEventListener('input', () => {
+  followup.hidden = !emailInput.value.trim();
+  if (followup.hidden) form.elements.emailFollowup.checked = false;
+});
 const family = get('family');
 const sku = get('sku');
 const mode = get('mode');
@@ -118,6 +127,7 @@ form.addEventListener('submit',async event=>{
   get('result').hidden=true;
   get('error').hidden=true;
   const data=Object.fromEntries(new FormData(form));
+  data.emailFollowup = form.elements.emailFollowup.checked && !!emailInput.value.trim();
   data.attribution=Object.fromEntries(['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].map(key=>[key,campaign.get(key)]));
   const button=get('submit');
   button.disabled=true;
