@@ -30,6 +30,8 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.07;letter-spacing:-.035em}h1{font
 .hero::before{background:linear-gradient(180deg,rgba(23,27,23,.14),rgba(23,27,23,.82) 42%,#171b17 100%)}
 .hero .hero-credit{right:15px;bottom:10px}.fields{grid-template-columns:1fr;gap:0}.card{padding:13px}}
 .quote form [hidden]{display:none!important}
+.quote form .email-followup{display:flex;align-items:start;gap:.55rem;margin-top:14px}
+.quote form .email-followup input{width:auto;margin:.3em 0 0;accent-color:var(--green)}
 .quote-contact{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
 .quote form .quote-contact .btn{background:white;border:1px solid var(--green);color:var(--green)}
 .quote form .quote-contact .btn:hover{background:var(--paper)}.quote form h3{margin-top:10px}.quote form .result{border-left:3px solid var(--green);background:var(--paper);padding:16px;margin-top:15px}.quote form .error{color:#842622;font-weight:700}.quote .preview{background:#363d35;padding:10px 14px;margin-top:20px} .quote .preview[hidden]{display:none}</style>
@@ -67,6 +69,7 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.07;letter-spacing:-.035em}h1{font
 <p class="note">Ingresa un teléfono, un correo o ambos para que Tresa pueda dar seguimiento a tu solicitud.</p>
 <div class="fields"><label>Teléfono<input name="phone" type="tel" autocomplete="tel" maxlength="32"></label><label>Correo<input name="email" type="email" autocomplete="email" maxlength="254"></label></div>
 <label>Detalles del pedido (opcional)<textarea name="notes" rows="2" maxlength="1000" placeholder="Especificación, presentación o fecha requerida."></textarea></label>
+<label class="email-followup" id="email-followup" hidden><input type="checkbox" name="emailFollowup">Acepto recibir correos de seguimiento de Tresa sobre soluciones de empaque.</label>
 <button class="btn" type="submit" id="submit">Ver estimado y registrar solicitud</button>
 <p class="note">Tresa utiliza estos datos para registrar tu requerimiento y responder a tu solicitud. <a href="https://www.tresasupply.com/aviso-de-privacidad" target="_blank" rel="noopener" style="color:#386040">Aviso de privacidad</a>.</p>
 <p class="error" id="error" role="alert" hidden></p><div class="result" id="result" role="status" hidden></div>
@@ -78,6 +81,12 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.07;letter-spacing:-.035em}h1{font
 <script is:inline>
 const get = id => document.getElementById(id);
 const form = get('quote-form');
+const emailInput = form.elements.email;
+const followup = get('email-followup');
+emailInput.addEventListener('input', () => {
+  followup.hidden = !emailInput.value.trim();
+  if (followup.hidden) form.elements.emailFollowup.checked = false;
+});
 const family = get('family');
 const sku = get('sku');
 const mode = get('mode');
@@ -136,6 +145,7 @@ form.addEventListener('submit',async event=>{
   get('result').hidden=true;
   get('error').hidden=true;
   const data=Object.fromEntries(new FormData(form));
+  data.emailFollowup = form.elements.emailFollowup.checked && !!emailInput.value.trim();
   data.attribution=Object.fromEntries(['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].map(key=>[key,campaign.get(key)]));
   const button=get('submit');
   button.disabled=true;
