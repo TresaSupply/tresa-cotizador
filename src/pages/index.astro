@@ -60,7 +60,7 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.07;letter-spacing:-.035em}h1{font
 <section class="quote section" id="cotizar"><div class="shell">
 <div><p class="tag">Cotizaciones de empaque</p><h2>Consulta tu precio</h2>
 <p>Elige la categoría, la presentación y la cantidad. Para hojas de foam, indica sus medidas para estimar cuántas caben por rollo.</p>
-<p>Los importes preliminares tienen vigencia de 15 días desde su emisión, sujetos a disponibilidad. A partir de 21 rollos, revisamos el descuento progresivo.</p>
+<p>Los importes preliminares tienen vigencia de 15 días desde su emisión, sujetos a disponibilidad.</p>
 <p class="preview" id="preview-note" hidden>Vista previa. Calcula con datos de prueba. El registro de solicitudes se activa al instalar el cotizador en el sitio.</p></div>
 <form id="quote-form" novalidate>
 <div class="fields">
@@ -74,7 +74,16 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.07;letter-spacing:-.035em}h1{font
 </div>
 <label id="foam-mode" hidden>¿Qué quieres calcular?<select name="mode" id="mode"><option value="direct">Cotizar por rollo</option><option value="sheets">Calcular hojas por rollo</option></select></label>
 <div class="fields" id="dimensions" hidden><label>Ancho de hoja (cm)<input name="width" type="number" min="0.1" step="0.1" inputmode="decimal"></label><label>Largo de hoja (cm)<input name="length" type="number" min="0.1" step="0.1" inputmode="decimal"></label></div>
-<div class="fields"><label><span id="quantity-label">Cantidad</span><input name="quantity" id="quantity" type="number" min="1" step="1" required></label><label>Ciudad de entrega<input name="city" autocomplete="address-level2" maxlength="100" required></label></div>
+<div class="fields"><label><span id="quantity-label">Cantidad</span><input name="quantity" id="quantity" type="number" min="1" step="1" required></label><label>Ciudad de entrega
+<select name="city" required>
+<option value="" disabled selected>Selecciona una opción</option>
+<option>Saltillo (ZMM)</option>
+<option>León</option>
+<option>Querétaro</option>
+<option>Edo Mex</option>
+<option>Monterrey (ZMM)</option>
+</select>
+</label></div>
 <p class="note">Ingresa un teléfono, un correo o ambos para que Tresa pueda dar seguimiento a tu solicitud.</p>
 <div class="fields"><label>Teléfono<input name="phone" type="tel" autocomplete="tel" maxlength="32"></label><label>Correo<input name="email" type="email" autocomplete="email" maxlength="254"></label></div>
 <label>Detalles del pedido (opcional)<textarea name="notes" rows="2" maxlength="1000" placeholder="Especificación, presentación o fecha requerida."></textarea></label>
