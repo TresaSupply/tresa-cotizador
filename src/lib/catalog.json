@@ -192,22 +192,11 @@
     "roll": null
   },
   {
-    "sku": "F5",
-    "family": "Foam",
-    "name": "POLYFOAM LIGERO BLANCO 1/2″ · 1.30 x 30 M",
-    "unit": "rollo",
-    "cents": 107180,
-    "roll": [
-      1300,
-      30000
-    ]
-  },
-  {
     "sku": "F6",
     "family": "Foam",
     "name": "POLYFOAM LIGERO BLANCO 1/2″ · 1.30 X 59 M",
     "unit": "rollo",
-    "cents": null,
+    "cents": 264000,
     "roll": [
       1300,
       59000
